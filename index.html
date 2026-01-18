@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Resume | Julieanna Gomez</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --deep-emerald: #1a3c34;
+            --accent-gold: #c6934b;
+            --bg-cream: #f9f8f3;
+            --text-dark: #2d2d2d;
+            --sidebar-text: #e0e0e0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: #e5e5e5;
+            color: var(--text-dark);
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        .resume-container {
+            max-width: 950px;
+            margin: 0 auto;
+            background: white;
+            display: flex;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+            min-height: 1100px;
+        }
+
+        /* Sidebar Styling */
+        .sidebar {
+            width: 35%;
+            background-color: var(--deep-emerald);
+            color: var(--sidebar-text);
+            padding: 40px 30px;
+        }
+
+        .profile-photo {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 5px solid var(--accent-gold);
+            margin: 0 auto 30px;
+            overflow: hidden;
+            background: #eee;
+        }
+
+        .profile-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .sidebar-section {
+            margin-bottom: 35px;
+        }
+
+        .sidebar-section h3 {
+            color: white;
+            text-transform: uppercase;
+            font-size: 1rem;
+            letter-spacing: 1px;
+            border-bottom: 1px solid var(--accent-gold);
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+        }
+
+        .contact-list {
+            list-style: none;
+            font-size: 0.85rem;
+        }
+
+        .contact-list li {
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+        }
+
+        .contact-list i {
+            color: var(--accent-gold);
+            margin-right: 12px;
+            width: 15px;
+        }
+
+        .skill-list {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .skill-list li {
+            font-size: 0.8rem;
+            background: rgba(255,255,255,0.1);
+            padding: 4px 10px;
+            border-radius: 3px;
+            border: 1px solid rgba(198, 147, 75, 0.3);
+        }
+
+        /* Main Content Styling */
+        .main-content {
+            width: 65%;
+            padding: 50px;
+        }
+
+        .header-banner {
+            background: var(--deep-emerald);
+            padding: 40px;
+            margin: -50px -50px 40px -50px;
+            color: white;
+            text-align: center;
+        }
+
+        .header-banner h1 {
+            font-size: 2.5rem;
+            letter-spacing: 3px;
+            margin: 0;
+        }
+
+        .section-title {
+            color: var(--deep-emerald);
+            text-transform: uppercase;
+            font-size: 1.2rem;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+            margin-top: 30px;
+            display: block;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background: var(--accent-gold);
+            margin-top: 5px;
+        }
+
+        .summary-text, .experience-text {
+            color: #444;
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+
+        .experience-item {
+            margin-bottom: 25px;
+            border-left: 2px solid var(--bg-cream);
+            padding-left: 15px;
+        }
+
+        .exp-header {
+            display: flex;
+            justify-content: space-between;
+            font-weight: bold;
+            color: var(--deep-emerald);
+            margin-bottom: 5px;
+        }
+
+        .portfolio-item {
+            background: var(--bg-cream);
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 10px;
+            border-left: 4px solid var(--accent-gold);
+        }
+
+        @media print {
+            body { padding: 0; }
+            .resume-container { box-shadow: none; width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="resume-container">
+        <aside class="sidebar">
+            <div class="profile-photo">
+                <img src="aa.jpg" alt="Julieanna Gomez">
+            </div>
+
+            <div class="sidebar-section">
+                <h3>Contact Info</h3>
+                <ul class="contact-list">
+                    <li><i class="fas fa-phone"></i> +6396 534 83311</li>
+                    <li><i class="fas fa-envelope"></i> jgomez@antiquespride.edu.ph</li>
+                    <li><i class="fas fa-location-dot"></i> Bunsod Valderrama, Antique</li>
+                    <li><i class="fas fa-globe"></i> Julieanna Gomez</li>
+                </ul>
+            </div>
+
+            <div class="sidebar-section">
+                <h3>Skills</h3>
+                <ul class="skill-list">
+                    <li>Figma</li>
+                    <li>Adobe XD</li>
+                    <li>Adobe Photoshop</li>
+                    <li>HTML/CSS</li>
+                    <li>UI/UX Design</li>
+                </ul>
+            </div>
+
+            <div class="sidebar-section">
+                <h3>Education</h3>
+                <p style="font-weight: bold; color: white;">B.S. Information Technology</p>
+                <p style="font-size: 0.85rem;">University of Antique</p>
+                <p style="font-size: 0.8rem; color: var(--accent-gold);">2023 - Present</p>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="header-banner">
+                <h1>JULIEANNA GOMEZ</h1>
+            </header>
+
+            <section>
+                <h3 class="section-title">Professional Summary</h3>
+                <p class="summary-text">
+                    I possess a versatile technical skill set that bridges the gap between creative design 
+                    and functional development. I am proficient in UI/UX design using <strong>Figma</strong>, 
+                    <strong>Adobe Photoshop</strong>, and <strong>Adobe XD</strong>. Additionally, I have a 
+                    solid foundation in <strong>HTML</strong> and <strong>CSS</strong>.
+                </p>
+            </section>
+            
+            <section>
+                <h3 class="section-title">Work Experience</h3>
+                <div class="experience-item">
+                    <div class="exp-header">
+                        <span>Student Assistant</span>
+                        <span>2023 - Present</span>
+                    </div>
+                    <p class="experience-text">
+                        Providing essential administrative and clerical support to departmental staff while 
+                        maintaining high academic standards. Responsibilities include managing digital filing 
+                        systems and assisting in event organization.
+                    </p>
+                </div>
+            </section>
+
+            <section>
+                <h3 class="section-title">Portfolio</h3>
+                <div class="portfolio-item">
+                    <strong>KIDEMYG:</strong>
+                    <p style="font-size: 0.9rem;">A mobile app for kids where they can learn.</p>
+                </div>
+               
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>
